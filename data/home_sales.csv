@@ -1,0 +1,171 @@
+listing_id,close_date,address,subdivision,city,state,zip,property_type,bedrooms,bathrooms,sqft,year_built,lot_acres,garage_spaces,days_on_market,price_per_sqft,sale_price
+100021,2025-06-01,9373 Heritage Green Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,2855,1997,0.39,2,28,213.49,609500
+100012,2025-06-03,1054 West Chester Rd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2568,2017,0.24,3,23,216.51,556000
+100002,2025-06-03,5589 Reflections Dr,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,3172,2011,0.29,3,15,226.99,720000
+100004,2025-06-03,4748 Charwood Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,2948,2007,0.49,3,16,207.6,612000
+100007,2025-06-03,7672 Yankee Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2443,1998,0.43,2,5,207.12,506000
+100014,2025-06-06,3365 Aster Park Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,3518,1999,0.18,2,42,205.51,723000
+100020,2025-06-07,8944 Tylersville Rd,Four Bridges,West Chester,OH,45069,Single Family,4,3,2531,1987,0.15,3,27,194.78,493000
+100018,2025-06-08,470 Smith Rd,Four Bridges,West Chester,OH,45069,Single Family,4,3,2724,2023,0.29,2,11,232.2,632500
+100015,2025-06-09,325 Smith Rd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2179,1994,0.19,2,33,174.85,381000
+100017,2025-06-10,5584 Union Centre Blvd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2550,1994,0.27,3,23,192.35,490500
+100011,2025-06-11,9621 Union Centre Blvd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2702,1996,0.27,2,10,179.13,484000
+100009,2025-06-13,4122 Muhlhauser Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2988,2003,0.35,2,33,209.17,625000
+100005,2025-06-14,8066 Stablewatch Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,2346,1992,0.35,2,17,192.24,451000
+100006,2025-06-15,7080 Wetherington Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,3168,2004,0.35,2,33,213.07,675000
+100013,2025-06-15,7221 Aster Park Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,2010,2007,0.3,2,26,192.79,387500
+100016,2025-06-17,4787 Charwood Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,2900,2012,0.48,2,14,226.72,657500
+100001,2025-06-22,7881 Cincinnati Dayton Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,2250,2011,0.37,2,27,201.33,453000
+100003,2025-06-23,2026 Union Centre Blvd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2726,1999,0.21,3,20,197.91,539500
+100019,2025-06-28,2633 Heritage Green Dr,Aston Woods,West Chester,OH,45069,Single Family,4,3,2355,2012,0.19,3,24,223.78,527000
+100010,2025-06-29,1607 West Chester Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2575,1997,0.16,2,26,190.68,491000
+100008,2025-06-30,8547 Cox Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,3091,2011,0.25,2,23,231.32,715000
+100022,2025-06-30,7795 Union Centre Blvd,Aston Woods,West Chester,OH,45069,Single Family,4,3,3577,1999,0.24,2,15,190.94,683000
+100038,2025-07-02,1040 Cincinnati Dayton Rd,Four Bridges,West Chester,OH,45069,Single Family,4,3,3475,2009,0.21,3,14,218.27,758500
+100036,2025-07-02,2103 Yankee Rd,Reflections,West Chester,OH,45011,Single Family,4,3,2960,2011,0.25,2,41,210.3,622500
+100041,2025-07-03,9366 Cincinnati Dayton Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2862,2005,0.19,2,33,206.67,591500
+100027,2025-07-04,3804 Reflections Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,2010,2000,0.17,3,22,220.4,443000
+100029,2025-07-05,2918 Yankee Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,2913,2022,0.18,2,34,246.48,718000
+100024,2025-07-05,4936 Cincinnati Dayton Rd,Reflections,West Chester,OH,45241,Single Family,4,3,2589,2012,0.15,2,25,212.63,550500
+100040,2025-07-07,6744 Liberty Way,The Cloisters,West Chester,OH,45011,Single Family,4,3,3033,1983,0.43,2,22,181.34,550000
+100034,2025-07-11,3737 Cincinnati Dayton Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2834,2005,0.24,2,49,212.07,601000
+100039,2025-07-17,4971 Beckett Ridge Blvd,Four Bridges,West Chester,OH,45241,Single Family,4,3,3304,2009,0.12,2,34,217.92,720000
+100031,2025-07-20,5754 Heritage Green Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,2750,1993,0.31,2,54,217.64,598500
+100026,2025-07-21,1180 Wetherington Dr,Heritage Green,West Chester,OH,45011,Single Family,4,3,3650,1991,0.25,2,32,182.74,667000
+100025,2025-07-23,1489 Liberty Way,Stonebridge,West Chester,OH,45241,Single Family,4,3,2675,1993,0.26,2,16,189.91,508000
+100037,2025-07-23,1460 Heritage Green Dr,Aston Woods,West Chester,OH,45011,Single Family,4,3,2783,2016,0.36,3,10,235.0,654000
+100035,2025-07-24,3350 West Chester Rd,Four Bridges,West Chester,OH,45011,Single Family,4,3,2720,1989,0.25,3,49,187.68,510500
+100032,2025-07-25,9035 Beckett Ridge Blvd,Aston Woods,West Chester,OH,45011,Single Family,4,3,2216,2016,0.31,3,40,201.71,447000
+100030,2025-07-25,3996 Stablewatch Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,2635,1998,0.3,2,41,201.14,530000
+100023,2025-07-29,6972 Charwood Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,2912,2018,0.29,2,28,203.98,594000
+100028,2025-07-30,1142 Reflections Dr,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2010,1984,0.49,2,51,160.7,323000
+100033,2025-07-30,8589 Stablewatch Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,2876,2002,0.25,2,31,200.8,577500
+100042,2025-08-01,7205 Stablewatch Dr,Aston Woods,West Chester,OH,45069,Single Family,4,3,2393,1992,0.3,2,48,183.45,439000
+100048,2025-08-01,2780 Tylersville Rd,Reflections,West Chester,OH,45241,Single Family,4,3,3399,2003,0.2,2,21,188.44,640500
+100043,2025-08-03,4597 Liberty Way,Heritage Green,West Chester,OH,45069,Single Family,4,3,3867,1999,0.12,2,33,195.63,756500
+100052,2025-08-05,4146 Stablewatch Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,2826,2014,0.2,2,36,220.1,622000
+100045,2025-08-08,2483 West Chester Rd,Wetherington,West Chester,OH,45011,Single Family,4,3,2970,2010,0.29,2,38,217.34,645500
+100050,2025-08-08,9464 Cincinnati Dayton Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2236,1994,0.32,2,36,189.18,423000
+100061,2025-08-09,2512 Stablewatch Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,2010,2009,0.23,2,23,181.09,364000
+100060,2025-08-10,1890 Beckett Ridge Blvd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2537,2019,0.29,2,28,246.55,625500
+100058,2025-08-11,206 Aster Park Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,2958,1995,0.33,3,33,187.29,554000
+100053,2025-08-11,5700 Yankee Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2213,1996,0.25,2,20,200.41,443500
+100049,2025-08-13,1813 Union Centre Blvd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2086,2006,0.18,2,10,202.78,423000
+100044,2025-08-13,9969 Cox Rd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2010,1992,0.32,3,15,184.58,371000
+100057,2025-08-16,3712 Cincinnati Dayton Rd,Aston Woods,West Chester,OH,45241,Single Family,4,3,2010,1984,0.42,2,14,162.44,326500
+100054,2025-08-17,3670 Heritage Green Dr,Four Bridges,West Chester,OH,45011,Single Family,4,3,2838,2009,0.25,2,32,199.08,565000
+100055,2025-08-17,8389 Muhlhauser Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2793,2008,0.27,2,37,201.58,563000
+100056,2025-08-23,3207 Tylersville Rd,Reflections,West Chester,OH,45069,Single Family,4,3,3069,2015,0.32,2,28,228.74,702000
+100059,2025-08-25,9903 Aster Park Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,3070,1993,0.37,3,21,177.52,545000
+100047,2025-08-26,8395 West Chester Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2010,1993,0.35,3,45,185.32,372500
+100046,2025-08-26,6098 Heritage Green Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,3143,1997,0.33,2,42,193.13,607000
+100051,2025-08-29,4793 Smith Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,3262,1998,0.39,2,36,195.13,636500
+100066,2025-09-03,1229 Cincinnati Dayton Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2628,2006,0.12,3,24,201.29,529000
+100074,2025-09-04,3716 Tylersville Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2140,1981,0.3,3,34,179.91,385000
+100068,2025-09-08,4174 Tylersville Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2135,1996,0.23,3,15,189.23,404000
+100064,2025-09-08,345 Yankee Rd,Aston Woods,West Chester,OH,45069,Single Family,4,3,2716,2006,0.29,2,45,215.21,584500
+100072,2025-09-17,8876 Stablewatch Dr,Wetherington,West Chester,OH,45069,Single Family,4,3,3523,2024,0.24,2,33,233.75,823500
+100073,2025-09-17,1454 Tylersville Rd,Four Bridges,West Chester,OH,45241,Single Family,4,3,3001,1984,0.35,3,32,172.78,518500
+100063,2025-09-18,5037 Stablewatch Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,3726,2000,0.25,2,21,188.54,702500
+100071,2025-09-19,6748 Wetherington Dr,Wetherington,West Chester,OH,45011,Single Family,4,3,2765,2005,0.22,2,31,197.65,546500
+100065,2025-09-22,9818 Charwood Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,2840,1984,0.27,2,39,162.15,460500
+100062,2025-09-28,8459 Union Centre Blvd,Stonebridge,West Chester,OH,45011,Single Family,4,3,2628,2000,0.3,2,44,202.82,533000
+100070,2025-09-28,2421 Tylersville Rd,Four Bridges,West Chester,OH,45011,Single Family,4,3,2066,2007,0.2,3,39,211.76,437500
+100075,2025-09-29,7543 Cincinnati Dayton Rd,Four Bridges,West Chester,OH,45069,Single Family,4,3,2903,1991,0.3,2,16,178.78,519000
+100069,2025-09-29,582 Union Centre Blvd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2448,1994,0.33,3,16,189.54,464000
+100067,2025-09-30,7524 Aster Park Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,2348,2004,0.44,3,58,202.94,476500
+100081,2025-10-01,3397 Muhlhauser Rd,Stonebridge,West Chester,OH,45011,Single Family,4,3,2743,2010,0.18,2,24,207.44,569000
+100083,2025-10-01,9195 Tylersville Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2202,1988,0.32,2,36,178.25,392500
+100088,2025-10-04,9917 Wetherington Dr,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,3398,2002,0.3,2,39,204.53,695000
+100087,2025-10-10,7411 Stablewatch Dr,The Cloisters,West Chester,OH,45011,Single Family,4,3,2913,1980,0.29,2,59,151.73,442000
+100078,2025-10-10,9557 Charwood Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,2499,1996,0.23,2,33,202.28,505500
+100082,2025-10-11,2359 Liberty Way,The Cloisters,West Chester,OH,45241,Single Family,4,3,2259,2000,0.39,2,28,176.18,398000
+100086,2025-10-16,4198 Aster Park Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,3295,1990,0.37,3,54,184.83,609000
+100085,2025-10-18,4598 Heritage Green Dr,Four Bridges,West Chester,OH,45241,Single Family,4,3,3612,2008,0.24,3,35,210.83,761500
+100077,2025-10-20,4439 Stablewatch Dr,Stonebridge,West Chester,OH,45241,Single Family,4,3,3151,2006,0.52,2,37,209.77,661000
+100076,2025-10-20,6568 Cox Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2010,1982,0.33,2,48,140.05,281500
+100084,2025-10-22,8508 West Chester Rd,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,3137,1982,0.12,2,26,178.04,558500
+100080,2025-10-31,3090 West Chester Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2632,1989,0.27,2,28,166.79,439000
+100079,2025-10-31,4605 Wetherington Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,3206,1978,0.2,2,27,140.52,450500
+100097,2025-11-01,9552 Liberty Way,Wetherington,West Chester,OH,45069,Single Family,4,3,2764,2005,0.28,2,20,203.33,562000
+100098,2025-11-02,4736 West Chester Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2721,2003,0.21,2,38,181.0,492500
+100101,2025-11-04,8533 Union Centre Blvd,Four Bridges,West Chester,OH,45011,Single Family,4,3,2010,1992,0.22,2,39,175.87,353500
+100099,2025-11-05,3017 Union Centre Blvd,Heritage Green,West Chester,OH,45011,Single Family,4,3,2266,2010,0.29,2,43,182.26,413000
+100089,2025-11-06,2804 Liberty Way,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,3179,2002,0.3,3,30,193.61,615500
+100093,2025-11-11,4750 Reflections Dr,Reflections,West Chester,OH,45011,Single Family,4,3,2203,1996,0.42,3,29,185.66,409000
+100094,2025-11-14,1135 Charwood Dr,Aston Woods,West Chester,OH,45011,Single Family,4,3,2764,2000,0.4,3,62,195.01,539000
+100096,2025-11-18,9359 Cincinnati Dayton Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2812,2006,0.6,2,55,192.57,541500
+100102,2025-11-19,9420 Muhlhauser Rd,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,2979,1983,0.32,3,62,163.98,488500
+100092,2025-11-20,4010 Smith Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2653,1995,0.31,2,47,176.4,468000
+100091,2025-11-22,9834 Smith Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2229,2006,0.32,3,41,209.74,467500
+100090,2025-11-26,8750 Stablewatch Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,2995,2006,0.12,2,56,212.19,635500
+100100,2025-11-29,3113 Beckett Ridge Blvd,Four Bridges,West Chester,OH,45069,Single Family,4,3,2858,2013,0.17,3,46,198.74,568000
+100095,2025-11-30,3833 Charwood Dr,Reflections,West Chester,OH,45011,Single Family,4,3,2320,1998,0.42,3,66,182.54,423500
+100108,2025-12-02,7532 Aster Park Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,2979,1988,0.21,2,72,166.0,494500
+100104,2025-12-03,8890 Cox Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2287,2008,0.42,2,35,194.8,445500
+100106,2025-12-05,9175 Cox Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2898,2009,0.16,2,56,212.91,617000
+100105,2025-12-06,9526 Tylersville Rd,Stonebridge,West Chester,OH,45241,Single Family,4,3,3653,1999,0.32,2,45,190.94,697500
+100107,2025-12-26,7441 Union Centre Blvd,Stonebridge,West Chester,OH,45069,Single Family,4,3,3326,2005,0.24,2,50,166.12,552500
+100109,2025-12-28,714 Muhlhauser Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2812,1989,0.27,2,42,158.43,445500
+100103,2025-12-28,7130 Smith Rd,Heritage Green,West Chester,OH,45011,Single Family,4,3,2783,1989,0.2,2,38,176.43,491000
+100116,2026-01-02,3272 Liberty Way,Aston Woods,West Chester,OH,45069,Single Family,4,3,3045,1978,0.24,2,47,154.52,470500
+100115,2026-01-09,6779 Reflections Dr,Aston Woods,West Chester,OH,45069,Single Family,4,3,2248,1989,0.29,2,55,164.81,370500
+100110,2026-01-10,6632 Aster Park Dr,Four Bridges,West Chester,OH,45069,Single Family,4,3,2699,2004,0.34,2,61,181.36,489500
+100113,2026-01-22,4140 West Chester Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,3118,2003,0.29,2,39,191.95,598500
+100112,2026-01-23,7410 Muhlhauser Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,3040,1998,0.23,2,69,199.67,607000
+100114,2026-01-25,2058 Smith Rd,Heritage Green,West Chester,OH,45011,Single Family,4,3,2913,2010,0.24,2,33,206.66,602000
+100111,2026-01-31,4550 Wetherington Dr,Aston Woods,West Chester,OH,45011,Single Family,4,3,2972,1983,0.3,2,55,164.87,490000
+100120,2026-02-02,3427 West Chester Rd,Heritage Green,West Chester,OH,45011,Single Family,4,3,2676,2019,0.23,3,46,208.15,557000
+100118,2026-02-09,8448 Reflections Dr,Aston Woods,West Chester,OH,45011,Single Family,4,3,3085,2003,0.2,2,53,187.36,578000
+100122,2026-02-14,8859 Beckett Ridge Blvd,Reflections,West Chester,OH,45069,Single Family,4,3,2468,2019,0.3,2,47,219.81,542500
+100119,2026-02-18,2963 Wetherington Dr,The Cloisters,West Chester,OH,45069,Single Family,4,3,2652,2003,0.52,2,48,206.83,548500
+100123,2026-02-23,6560 Cox Rd,Aston Woods,West Chester,OH,45241,Single Family,4,3,2010,2009,0.25,2,56,197.76,397500
+100117,2026-02-24,8553 Union Centre Blvd,The Cloisters,West Chester,OH,45069,Single Family,4,3,2982,1995,0.28,2,56,174.88,521500
+100121,2026-02-27,1624 Cox Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2712,1999,0.17,2,35,169.25,459000
+100127,2026-03-03,8621 Wetherington Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,2636,1999,0.25,3,38,188.16,496000
+100135,2026-03-04,4284 Cincinnati Dayton Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,3691,1987,0.19,2,25,164.45,607000
+100130,2026-03-06,8762 Heritage Green Dr,Aston Woods,West Chester,OH,45011,Single Family,4,3,2838,2013,0.31,2,42,220.05,624500
+100124,2026-03-07,608 Union Centre Blvd,Reflections,West Chester,OH,45069,Single Family,4,3,3508,2007,0.38,2,48,218.22,765500
+100128,2026-03-07,5090 Cincinnati Dayton Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2420,2018,0.26,3,41,218.39,528500
+100132,2026-03-09,7602 Tylersville Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2552,1997,0.17,2,29,184.56,471000
+100129,2026-03-11,1845 Smith Rd,Wetherington,West Chester,OH,45011,Single Family,4,3,2010,1978,0.23,3,46,160.45,322500
+100126,2026-03-16,622 Beckett Ridge Blvd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2798,2002,0.39,2,29,198.36,555000
+100125,2026-03-23,8032 Smith Rd,Stonebridge,West Chester,OH,45011,Single Family,4,3,3086,1985,0.2,2,59,176.93,546000
+100131,2026-03-24,5553 Muhlhauser Rd,Heritage Green,West Chester,OH,45011,Single Family,4,3,2069,1987,0.24,2,29,154.66,320000
+100133,2026-03-27,754 Union Centre Blvd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2821,2006,0.32,2,31,210.39,593500
+100134,2026-03-27,9360 West Chester Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2598,2006,0.34,3,53,216.71,563000
+100147,2026-04-04,4234 Smith Rd,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,3111,1998,0.12,2,3,208.61,649000
+100139,2026-04-07,2012 Heritage Green Dr,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,2181,2003,0.31,2,41,199.68,435500
+100144,2026-04-07,4710 West Chester Rd,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,3527,2006,0.26,3,10,185.0,652500
+100150,2026-04-08,899 Yankee Rd,Reflections,West Chester,OH,45011,Single Family,4,3,2010,1989,0.37,2,57,180.6,363000
+100136,2026-04-13,2133 Charwood Dr,Aston Woods,West Chester,OH,45241,Single Family,4,3,2426,1993,0.19,2,45,187.55,455000
+100145,2026-04-14,7770 Smith Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,2113,2001,0.48,2,29,197.59,417500
+100142,2026-04-16,2648 Cincinnati Dayton Rd,Heritage Green,West Chester,OH,45241,Single Family,4,3,2518,2013,0.29,2,34,211.48,532500
+100148,2026-04-16,4689 Muhlhauser Rd,Reflections,West Chester,OH,45069,Single Family,4,3,2425,2006,0.34,3,39,202.89,492000
+100146,2026-04-18,3806 Tylersville Rd,Beckett Ridge,West Chester,OH,45011,Single Family,4,3,3155,1983,0.21,2,35,162.12,511500
+100140,2026-04-25,9333 Liberty Way,Stonebridge,West Chester,OH,45069,Single Family,4,3,2269,2022,0.23,2,29,230.72,523500
+100138,2026-04-28,8080 Reflections Dr,Wetherington,West Chester,OH,45241,Single Family,4,3,3125,1991,0.33,2,41,178.24,557000
+100143,2026-04-28,5831 Heritage Green Dr,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,3062,2009,0.43,3,39,208.52,638500
+100149,2026-04-28,2221 West Chester Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,2480,2001,0.12,2,38,207.86,515500
+100137,2026-04-29,7566 Tylersville Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2010,1985,0.12,2,50,158.96,319500
+100141,2026-04-30,3522 Tylersville Rd,Stonebridge,West Chester,OH,45069,Single Family,4,3,3214,2020,0.2,2,27,222.15,714000
+100157,2026-05-02,2439 Yankee Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2010,2024,0.34,2,11,244.78,492000
+100169,2026-05-06,3206 Smith Rd,The Cloisters,West Chester,OH,45069,Single Family,4,3,3386,2005,0.26,2,27,188.28,637500
+100168,2026-05-07,4537 West Chester Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2235,1997,0.17,3,36,182.33,407500
+100167,2026-05-08,3152 Muhlhauser Rd,Wetherington,West Chester,OH,45069,Single Family,4,3,3123,1992,0.37,2,30,193.56,604500
+100166,2026-05-11,5340 Beckett Ridge Blvd,Aston Woods,West Chester,OH,45011,Single Family,4,3,2671,2024,0.13,2,33,263.38,703500
+100165,2026-05-12,6304 Tylersville Rd,Reflections,West Chester,OH,45011,Single Family,4,3,2132,1985,0.14,3,41,175.89,375000
+100170,2026-05-12,5029 Aster Park Dr,Reflections,West Chester,OH,45011,Single Family,4,3,3013,2012,0.12,2,19,225.36,679000
+100154,2026-05-12,9438 Aster Park Dr,Wetherington,West Chester,OH,45011,Single Family,4,3,3387,2016,0.38,3,32,241.81,819000
+100155,2026-05-15,4617 Stablewatch Dr,Stonebridge,West Chester,OH,45069,Single Family,4,3,3016,2004,0.31,3,3,223.64,674500
+100162,2026-05-19,603 Yankee Rd,Aston Woods,West Chester,OH,45069,Single Family,4,3,3288,1994,0.32,2,26,209.55,689000
+100164,2026-05-19,4307 Aster Park Dr,Heritage Green,West Chester,OH,45069,Single Family,4,3,2793,2023,0.32,2,17,230.22,643000
+100159,2026-05-20,9461 Stablewatch Dr,Stonebridge,West Chester,OH,45011,Single Family,4,3,2010,2017,0.42,2,40,253.73,510000
+100151,2026-05-21,499 Beckett Ridge Blvd,Reflections,West Chester,OH,45069,Single Family,4,3,2367,2007,0.32,2,55,199.41,472000
+100158,2026-05-25,2098 Cincinnati Dayton Rd,Heritage Green,West Chester,OH,45069,Single Family,4,3,2514,1995,0.35,3,27,199.48,501500
+100153,2026-05-25,1974 Cincinnati Dayton Rd,The Cloisters,West Chester,OH,45241,Single Family,4,3,2553,1998,0.24,2,38,178.81,456500
+100160,2026-05-26,2363 Charwood Dr,Reflections,West Chester,OH,45069,Single Family,4,3,2649,2006,0.42,2,37,200.64,531500
+100156,2026-05-26,6160 Tylersville Rd,Beckett Ridge,West Chester,OH,45069,Single Family,4,3,2795,2016,0.17,3,20,216.82,606000
+100163,2026-05-29,4338 West Chester Rd,Reflections,West Chester,OH,45011,Single Family,4,3,2602,1994,0.25,3,23,190.24,495000
+100161,2026-05-30,4422 Wetherington Dr,Aston Woods,West Chester,OH,45069,Single Family,4,3,2619,1990,0.19,2,27,187.29,490500
+100152,2026-05-30,1641 Liberty Way,Four Bridges,West Chester,OH,45241,Single Family,4,3,2697,1998,0.34,3,51,202.08,545000
